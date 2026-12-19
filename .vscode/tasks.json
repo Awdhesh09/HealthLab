@@ -1,141 +1,158 @@
-{
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"label": "Build HealthLab Backend",
-			"type": "shell",
-			"command": "dotnet",
-			"args": [
-				"build",
-				"Backend/WebAPI/WebAPI/WebAPI.csproj"
-			],
-			"isBackground": false,
-			"problemMatcher": [
-				"$msCompile"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build HealthLab Frontend",
-			"type": "shell",
-			"command": "npm",
-			"args": [
-				"run",
-				"build"
-			],
-			"isBackground": false,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Build HealthLab Frontend",
-			"type": "shell",
-			"command": "cmd.exe",
-			"args": [
-				"/d",
-				"/c",
-				"cd /d e:\\2026\\HealthLab\\Frontend\\WebUI && npm run build"
-			],
-			"isBackground": false,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Build HealthLab Frontend",
-			"type": "shell",
-			"command": "npm",
-			"args": [
-				"--prefix",
-				"e:\\2026\\HealthLab\\Frontend\\WebUI",
-				"run",
-				"build"
-			],
-			"isBackground": false,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Build HealthLab Frontend",
-			"type": "shell",
-			"command": "powershell.exe",
-			"args": [
-				"-NoProfile",
-				"-Command",
-				"Set-Location 'e:\\2026\\HealthLab\\Frontend\\WebUI'; npm run build"
-			],
-			"isBackground": false,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Build HealthLab Frontend Direct",
-			"type": "shell",
-			"command": "cmd.exe",
-			"args": [
-				"/d",
-				"/c",
-				"cd /d e:\\2026\\HealthLab\\Frontend\\WebUI && npm run build"
-			],
-			"isBackground": false,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Run HealthLab Backend",
-			"type": "shell",
-			"command": "dotnet",
-			"args": [
-				"run",
-				"--project",
-				"Backend/WebAPI/WebAPI/WebAPI.csproj",
-				"--launch-profile",
-				"https"
-			],
-			"isBackground": true,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Run HealthLab Frontend",
-			"type": "shell",
-			"command": "cmd.exe",
-			"args": [
-				"/d",
-				"/c",
-				"cd /d e:\\2026\\HealthLab\\Frontend\\WebUI && npm start -- --host localhost --port 4200"
-			],
-			"isBackground": true,
-			"problemMatcher": [],
-			"group": "build"
-		},
-		{
-			"label": "Rebuild HealthLab Backend",
-			"type": "shell",
-			"command": "dotnet",
-			"args": [
-				"build",
-				"Backend/WebAPI/WebAPI/WebAPI.csproj"
-			],
-			"isBackground": false,
-			"problemMatcher": [
-				"$msCompile"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Push HealthLab to GitHub",
-			"type": "shell",
-			"command": "powershell.exe",
-			"args": [
-				"-NoProfile",
-				"-ExecutionPolicy",
-				"Bypass",
-				"-File",
-				"e:\\2026\\HealthLab\\push-healthlab.ps1"
-			],
-			"isBackground": false,
-			"problemMatcher": [],
-			"group": "build"
-		}
-	]
+﻿{
+    "version":  "2.0.0",
+    "tasks":  [
+                  {
+                      "label":  "Build HealthLab Backend",
+                      "type":  "shell",
+                      "command":  "dotnet",
+                      "args":  [
+                                   "build",
+                                   "Backend/WebAPI/WebAPI/WebAPI.csproj"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+                                             "$msCompile"
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Build HealthLab Frontend",
+                      "type":  "shell",
+                      "command":  "npm",
+                      "args":  [
+                                   "run",
+                                   "build"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Build HealthLab Frontend",
+                      "type":  "shell",
+                      "command":  "cmd.exe",
+                      "args":  [
+                                   "/d",
+                                   "/c",
+                                   "cd /d e:\\2026\\HealthLab\\Frontend\\WebUI \u0026\u0026 npm run build"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Build HealthLab Frontend",
+                      "type":  "shell",
+                      "command":  "npm",
+                      "args":  [
+                                   "--prefix",
+                                   "e:\\2026\\HealthLab\\Frontend\\WebUI",
+                                   "run",
+                                   "build"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Build HealthLab Frontend",
+                      "type":  "shell",
+                      "command":  "powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-Command",
+                                   "Set-Location \u0027e:\\2026\\HealthLab\\Frontend\\WebUI\u0027; npm run build"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Build HealthLab Frontend Direct",
+                      "type":  "shell",
+                      "command":  "cmd.exe",
+                      "args":  [
+                                   "/d",
+                                   "/c",
+                                   "cd /d e:\\2026\\HealthLab\\Frontend\\WebUI \u0026\u0026 npm run build"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Run HealthLab Backend",
+                      "type":  "shell",
+                      "command":  "dotnet",
+                      "args":  [
+                                   "run",
+                                   "--project",
+                                   "Backend/WebAPI/WebAPI/WebAPI.csproj",
+                                   "--launch-profile",
+                                   "https"
+                               ],
+                      "isBackground":  true,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Run HealthLab Frontend",
+                      "type":  "shell",
+                      "command":  "cmd.exe",
+                      "args":  [
+                                   "/d",
+                                   "/c",
+                                   "cd /d e:\\2026\\HealthLab\\Frontend\\WebUI \u0026\u0026 npm start -- --host localhost --port 4200"
+                               ],
+                      "isBackground":  true,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Rebuild HealthLab Backend",
+                      "type":  "shell",
+                      "command":  "dotnet",
+                      "args":  [
+                                   "build",
+                                   "Backend/WebAPI/WebAPI/WebAPI.csproj"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+                                             "$msCompile"
+                                         ],
+                      "group":  "build"
+                  },
+                  {
+                      "label":  "Push HealthLab to GitHub",
+                      "type":  "shell",
+                      "command":  "git",
+                      "args":  [
+                                   "-C",
+                                   "e:\\2026\\HealthLab",
+                                   "push",
+                                   "-u",
+                                   "origin",
+                                   "main"
+                               ],
+                      "isBackground":  false,
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  "build"
+                  }
+              ]
 }
