@@ -1,0 +1,48 @@
+<section class="page-heading">
+  <div>
+    <p class="eyebrow">Overview</p>
+    <h1>Laboratory Dashboard</h1>
+    <p class="page-subtitle">Monitor daily operations and laboratory performance.</p>
+  </div>
+  <button class="primary-button" type="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6v20h12V8l-4-4Zm0 2.5L17.5 8H14V4.5ZM8 11h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg>
+    Generate Report
+  </button>
+</section>
+
+@if (loading()) { <div class="loading"><span></span> Loading laboratory data…</div> }
+@if (error()) { <div class="alert">{{ error() }}</div> }
+
+<section class="stat-grid">
+  <article class="stat-card blue"><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7V3Zm2 3h6v2H9V6Zm0 5h6v2H9v-2Zm0 5h4v2H9v-2Z"/></svg></span><div><p>Registered Orders</p><strong>{{ value('RegisteredOrders') }}</strong><small>Today</small></div></article>
+  <article class="stat-card amber"><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M9 2h6v2h-1v5.2l4.6 7.7A3.7 3.7 0 0 1 15.4 22H8.6a3.7 3.7 0 0 1-3.2-5.1L10 9.2V4H9V2Z"/></svg></span><div><p>Pending Specimens</p><strong>{{ value('PendingSpecimens') }}</strong><small>Awaiting processing</small></div></article>
+  <article class="stat-card purple"><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5V3Zm3 4v2h8V7H8Zm0 4v2h8v-2H8Zm0 4v2h5v-2H8Z"/></svg></span><div><p>Pending Results</p><strong>{{ value('PendingResults') }}</strong><small>For verification</small></div></article>
+  <article class="stat-card green"><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 14-4-4 1.4-1.4L10 13.2l6.6-6.6L18 8l-8 8Z"/></svg></span><div><p>Released Reports</p><strong>{{ value('ReleasedReports') }}</strong><small>Completed</small></div></article>
+  <article class="stat-card red"><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 2 1 21h22L12 2Zm-1 7h2v6h-2V9Zm0 8h2v2h-2v-2Z"/></svg></span><div><p>Critical Alerts</p><strong>{{ value('OpenCriticalAlerts') }}</strong><small>Requires action</small></div></article>
+  <article class="stat-card teal"><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v2.1A3.5 3.5 0 0 1 13 16.5V18h-2v-1.5a4 4 0 0 1-3-1.5l1.6-1.2c.4.6 1.1 1.2 2.4 1.2 1.2 0 2-.5 2-1.4 0-2.1-6-.8-6-4.6 0-1.7 1.2-3 3-3.4V7h2v.8c1.1.2 2.1.7 2.8 1.5l-1.5 1.3c-.5-.6-1.2-1.1-2.3-1.1-1.2 0-1.8.5-1.8 1.2 0 1.9 6 .7 6 4.5 0 1.8-1.2 3.1-3 3.5V20h-2v-2.1A4.3 4.3 0 0 1 7 16l1.5-1.3c.6.8 1.5 1.3 3.5 1.3Z"/></svg></span><div><p>Invoiced Amount</p><strong>{{ value('InvoicedAmount') | number:'1.2-2' }}</strong><small>Gross billing</small></div></article>
+</section>
+
+<section class="dashboard-grid">
+  <article class="panel wide">
+    <div class="panel-heading"><div><p class="eyebrow">Operations</p><h2>Recent Lab Orders</h2></div><span class="live-badge"><i></i> Live</span></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Accession</th><th>Patient ID</th><th>Priority</th><th>Status</th><th>Ordered</th></tr></thead>
+        <tbody>
+          @for (order of orders(); track order.orderId) {
+            <tr><td><strong class="accession">{{ order.accessionNumber }}</strong></td><td>{{ order.patientId }}</td><td><span class="priority" [class.urgent]="order.priority === 'Urgent'">{{ order.priority }}</span></td><td><span class="status-badge">{{ order.status }}</span></td><td class="date-cell">{{ order.orderedAtUtc | date:'MMM d, y, h:mm a' }}</td></tr>
+          } @empty { <tr><td colspan="5" class="empty">No lab orders found</td></tr> }
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <article class="panel">
+    <div class="panel-heading"><div><p class="eyebrow">Workload</p><h2>Order Status</h2></div></div>
+    <div class="workflow-list">
+      @for (status of dashboard()?.orderStatuses ?? []; track $index) {
+        <div class="workflow-row"><div><span class="workflow-dot" [style.--dot-color]="$index % 2 ? '#7a64d8' : '#3478e5'"></span><strong>{{ status['Status'] }}</strong></div><span class="workflow-count">{{ status['OrderCount'] }}</span></div>
+      } @empty { <p class="empty">No status data</p> }
+    </div>
+  </article>
+</section>

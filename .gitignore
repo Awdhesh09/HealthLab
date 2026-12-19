@@ -1,0 +1,21 @@
+# .NET build and IDE artifacts
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Node / Angular artifacts
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db

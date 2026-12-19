@@ -1,0 +1,175 @@
+Scripts were generated and saved successfully.
+Server: .\SQLEXPRESS
+Database: HealthLabDB
+Objects: 
+dbo.Addresses
+dbo.AiRequests
+dbo.Appointments
+dbo.AuditLogs
+dbo.Branches
+dbo.Clinics
+dbo.CriticalAlerts
+dbo.Departments
+dbo.Equipment
+dbo.InventoryItems
+dbo.InvoiceItems
+dbo.Invoices
+dbo.LabOrders
+dbo.LabOrderTests
+dbo.MaintenanceLogs
+dbo.PatientIdentifiers
+dbo.Patients
+dbo.Payments
+dbo.Permissions
+dbo.Physicians
+dbo.PurchaseOrderItems
+dbo.PurchaseOrders
+dbo.QualityControlRecords
+dbo.RefreshTokens
+dbo.ReportComments
+dbo.Reports
+dbo.RolePermissions
+dbo.Roles
+dbo.SpecimenEvents
+dbo.Specimens
+dbo.SpecimenTypes
+dbo.StockBatches
+dbo.StockTransactions
+dbo.Suppliers
+dbo.TestCatalog
+dbo.TestPanelItems
+dbo.TestReferenceRanges
+dbo.TestResultAttachments
+dbo.TestResults
+dbo.UserRoles
+dbo.Users
+dbo.usp_AuditLog_Search
+dbo.usp_Auth_ProvisionAdministrator
+dbo.usp_Auth_RecordFailedLogin
+dbo.usp_Auth_RecordSuccessfulLogin
+dbo.usp_Auth_Register
+dbo.usp_Auth_UpdatePasswordHash
+dbo.usp_Billing_CreateInvoice
+dbo.usp_Billing_RecordPayment
+dbo.usp_Dashboard_GetSummary
+dbo.usp_Inventory_CreateBatch
+dbo.usp_Inventory_PostTransaction
+dbo.usp_LabOrder_AddTest
+dbo.usp_LabOrder_Register
+dbo.usp_Patient_Create
+dbo.usp_Patient_GetById
+dbo.usp_Patient_Search
+dbo.usp_Report_Authorize
+dbo.usp_Report_Release
+dbo.usp_Specimen_Collect
+dbo.usp_Specimen_Receive
+dbo.usp_Specimen_Reject
+dbo.usp_TestResult_Verify
+Destination: Save to a single script file
+Path: E:\2026\HealthLab\Backend\SeedData.sql
+Encoding: Unicode
+Overwrite existing files: Yes
+
+Advanced scripting options
+General - ANSI Padding: False
+General - Append to File: False
+General - Check for object existence: False
+General - Continue scripting on Error: False
+General - Convert UDDTs to Base Types: False
+General - Generate Script for Dependent Objects: False
+General - Include Descriptive Headers: True
+General - Include Scripting Parameters Header: False
+General - Include system constraint names: False
+General - Include unsupported statements: False
+General - Schema qualify object names.: True
+General - Script Bindings: False
+General - Script Collation: False
+General - Script Defaults: True
+General - Script DROP and CREATE: Script CREATE
+General - Script Extended Properties: True
+General - Script for Server Version: SQL Server 2025
+General - Script for the database engine edition: Microsoft SQL Server Express Edition
+General - Script for the database engine type: Stand-alone instance
+General - Script Logins: False
+General - Script Object-Level Permissions: False
+General - Script Owner: False
+General - Script Statistics: Do not script statistics
+General - Script USE DATABASE: True
+General - Types of data to script: Schema only
+Table/View Options - Script Change Tracking: False
+Table/View Options - Script Check Constraints: True
+Table/View Options - Script Data Compression Options: True
+Table/View Options - Script Foreign Keys: True
+Table/View Options - Script Full-Text Indexes: False
+Table/View Options - Script Indexes: False
+Table/View Options - Script Primary Keys: True
+Table/View Options - Script Triggers: False
+Table/View Options - Script Unique Keys: True
+Table/View Options - Script Xml Compression Options: True
+
+Script generation details
+Getting the list of objects from 'HealthLabDB': Completed
+Preparing dbo.Addresses: Completed
+Preparing dbo.AiRequests: Completed
+Preparing dbo.Appointments: Completed
+Preparing dbo.AuditLogs: Completed
+Preparing dbo.Branches: Completed
+Preparing dbo.Clinics: Completed
+Preparing dbo.CriticalAlerts: Completed
+Preparing dbo.Departments: Completed
+Preparing dbo.Equipment: Completed
+Preparing dbo.InventoryItems: Completed
+Preparing dbo.InvoiceItems: Completed
+Preparing dbo.Invoices: Completed
+Preparing dbo.LabOrders: Completed
+Preparing dbo.LabOrderTests: Completed
+Preparing dbo.MaintenanceLogs: Completed
+Preparing dbo.PatientIdentifiers: Completed
+Preparing dbo.Patients: Completed
+Preparing dbo.Payments: Completed
+Preparing dbo.Permissions: Completed
+Preparing dbo.Physicians: Completed
+Preparing dbo.PurchaseOrderItems: Completed
+Preparing dbo.PurchaseOrders: Completed
+Preparing dbo.QualityControlRecords: Completed
+Preparing dbo.RefreshTokens: Completed
+Preparing dbo.ReportComments: Completed
+Preparing dbo.Reports: Completed
+Preparing dbo.RolePermissions: Completed
+Preparing dbo.Roles: Completed
+Preparing dbo.SpecimenEvents: Completed
+Preparing dbo.Specimens: Completed
+Preparing dbo.SpecimenTypes: Completed
+Preparing dbo.StockBatches: Completed
+Preparing dbo.StockTransactions: Completed
+Preparing dbo.Suppliers: Completed
+Preparing dbo.TestCatalog: Completed
+Preparing dbo.TestPanelItems: Completed
+Preparing dbo.TestReferenceRanges: Completed
+Preparing dbo.TestResultAttachments: Completed
+Preparing dbo.TestResults: Completed
+Preparing dbo.UserRoles: Completed
+Preparing dbo.Users: Completed
+Preparing dbo.usp_AuditLog_Search: Completed
+Preparing dbo.usp_Auth_ProvisionAdministrator: Completed
+Preparing dbo.usp_Auth_RecordFailedLogin: Completed
+Preparing dbo.usp_Auth_RecordSuccessfulLogin: Completed
+Preparing dbo.usp_Auth_Register: Completed
+Preparing dbo.usp_Auth_UpdatePasswordHash: Completed
+Preparing dbo.usp_Billing_CreateInvoice: Completed
+Preparing dbo.usp_Billing_RecordPayment: Completed
+Preparing dbo.usp_Dashboard_GetSummary: Completed
+Preparing dbo.usp_Inventory_CreateBatch: Completed
+Preparing dbo.usp_Inventory_PostTransaction: Completed
+Preparing dbo.usp_LabOrder_AddTest: Completed
+Preparing dbo.usp_LabOrder_Register: Completed
+Preparing dbo.usp_Patient_Create: Completed
+Preparing dbo.usp_Patient_GetById: Completed
+Preparing dbo.usp_Patient_Search: Completed
+Preparing dbo.usp_Report_Authorize: Completed
+Preparing dbo.usp_Report_Release: Completed
+Preparing dbo.usp_Specimen_Collect: Completed
+Preparing dbo.usp_Specimen_Receive: Completed
+Preparing dbo.usp_Specimen_Reject: Completed
+Preparing dbo.usp_TestResult_Verify: Completed
+Save to file: Completed
